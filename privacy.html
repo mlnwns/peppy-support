@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0b0a">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Peppy · 개인정보 처리방침</title><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20256%20256%22%3E%3Crect%20width%3D%22256%22%20height%3D%22256%22%20fill%3D%22black%22%20rx%3D%2254%22%2F%3E%3Cpath%20fill%3D%22white%22%20d%3D%22M44%2076H60L70%2065H96V85.367A22%2022%200%200%200%2096%20128.633V159.8L44%20191Z%20M104%2085.367A22%2022%200%200%201%20104%20128.633Z%20M104%20155L212%2090.2V191H104Z%22%2F%3E%3C%2Fsvg%3E">
+<style>:root {
+  color-scheme: dark;
+  --bg: #0b0b0a;
+  --panel: #161615;
+  --raised: #22221f;
+  --ink: #f4f1ea;
+  --sub: #b0ada5;
+  --line: #ffffff18;
+  --gold: #ffd60a;
+  background: var(--bg);
+  color: var(--ink);
+  font: 100%/1.6 -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+* { box-sizing: border-box }
+body { max-width: 728px; margin: auto; padding: max(18px, env(safe-area-inset-top)) clamp(16px, 5vw, 32px) max(36px, env(safe-area-inset-bottom)); overflow-wrap: anywhere }
+body:lang(ko) { word-break: keep-all }
+h1,h2,p,figure { margin: 0 }
+a,button,select { color: inherit; font: inherit; -webkit-tap-highlight-color: transparent; text-decoration: none }
+button,select,summary { cursor: pointer }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px }
+svg { display: block; width: 22px; height: 22px; flex: none }
+header,.logo,.locale,.mail,summary,.footer-link,.other,.address { display: flex; align-items: center }
+header { justify-content: space-between; gap: 12px; margin: 0 0 clamp(32px, 5vw, 54px) }
+.logo { font-size: 2rem; font-weight: 950; letter-spacing: -.065em; line-height: 1; min-height: 44px; gap: 9px; -webkit-text-stroke: .015em }
+.logo svg { width: 1.05em; height: .9em }
+.locale,.copy { border-radius: 999px; border: 1px solid var(--line); background: var(--panel) }
+.locale { position: relative; padding: 0 14px; gap: 8px; min-height: 44px; font-size: .9rem; font-weight: 600 }
+.locale svg { height: 18px; width: 18px }
+.locale svg:last-of-type { width: 14px; color: var(--sub) }
+select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; border: 0 }
+.locale:focus-within { outline: 2px solid var(--gold); outline-offset: 3px }
+h1 { font-size: clamp(1.625rem, 4.8vw, 2rem); line-height: 1.25; font-weight: 760; letter-spacing: -.045em }
+h2 { font-size: 1.08rem; line-height: 1.42; font-weight: 680; letter-spacing: -.02em }
+.date,.eyebrow { font-size: .9rem; color: var(--sub) }
+.date { margin: 9px 0 0 }
+.eyebrow { margin: 0 0 10px 4px; font-weight: 600 }
+section { margin-top: 28px }
+.card,.privacy section { background: var(--panel); border-radius: 20px }
+.privacy section { padding: clamp(18px, 3.5vw, 26px); margin-top: 14px }
+.privacy section:first-of-type { margin-top: 26px }
+p { color: #c7c4bc; margin-top: 10px; font-size: .975rem; letter-spacing: -.008em; line-height: 1.72 }
+p+p { margin-top: 12px }
+.resources { margin: 14px 0 -6px; display: flex; flex-wrap: wrap; gap: 4px 14px }
+.other { color: var(--ink); min-height: 44px; gap: 6px; text-decoration: underline; text-decoration-color: #ffffff49; text-underline-offset: 4px; font-size: .94rem }
+.other svg { width: 15px; height: 15px; color: var(--sub) }
+.faq { padding: 0 clamp(16px, 3vw, 22px) }
+details+details { border-top: 1px solid var(--line) }
+summary { list-style: none; gap: 13px; font-size: 1rem; letter-spacing: -.02em; font-weight: 560; min-height: 64px; padding: 16px 0; line-height: 1.45 }
+summary::-webkit-details-marker { display: none }
+summary svg:last-child,.footer-link svg:last-child { margin-left: auto; width: 17px; height: 17px; color: var(--sub) }
+details[open] summary svg:first-child { color: var(--gold) }
+details[open] summary svg:last-child { transform: rotate(180deg) }
+details p { margin: -5px 6px 0 35px; padding-bottom: 19px; font-size: .955rem }
+.contact { padding: 13px 20px 19px }
+.address { justify-content: space-between; gap: 8px }
+.mail { gap: 11px; min-height: 44px; font-size: 1.08rem; font-weight: 650; letter-spacing: -.025em; min-width: 0 }
+.contact p { color: var(--sub); font-size: .92rem; margin-top: 7px; line-height: 1.65 }
+.copy { flex: none; min-height: 44px; min-width: 44px; padding: 0; display: grid; place-items: center; background: var(--raised) }
+.copy svg { width: 19px; height: 19px }
+.copy .done,.copy[data-copied] .sheets { display: none }
+.copy[data-copied] .done { display: block; color: var(--gold) }
+.feedback { color: var(--sub); font-size: .875rem }
+.feedback:not(:empty){ display: block; margin-top: 8px }
+footer { border-top: 1px solid var(--line); margin-top: 32px; padding-top: 16px }
+.footer-link { gap: 10px; min-height: 48px; padding: 4px; font-size: .95rem; font-weight: 550 }
+.footer-link svg:first-child { width: 19px; height: 19px }
+.footer-link svg:last-child { transform: rotate(-90deg) }
+noscript a { display: inline-block; padding: 8px }
+@media (max-width: 460px) {
+  header { margin-bottom: 30px }
+  .logo { font-size: 1.85rem; gap: 7px }
+  .locale { padding: 0 12px; gap: 6px }
+  summary { gap: 11px; font-size: .96rem; min-height: 60px }
+  details p { margin-left: 0; margin-right: 0 }
+  .contact { padding: 12px 16px 16px }
+  .mail { font-size: .98rem; gap: 8px }
+  section { margin-top: 22px }
+  footer { margin-top: 24px; padding-top: 12px }
+}
+@media (max-width: 350px) {
+  .logo { font-size: 1.6rem }
+  .locale { padding-inline: 10px; font-size: .85rem }
+  .mail svg { display: none }
+  .faq { padding-inline: 14px }
+  summary { font-size: .92rem; gap: 9px }
+}
+@media (hover: hover) { .other:hover,.mail:hover,summary:hover,.footer-link:hover { color: var(--gold) } .copy:hover,.locale:hover { background: #2d2d2b } }
+@media (prefers-reduced-motion:no-preference) { summary svg:last-child { transition: transform .2s ease } button:active { transform: scale(.94) } }
+@media print { .locale,.copy,footer { display: none } section { break-inside: avoid } :root,* { background: white !important; color: black !important } }</style>
+<noscript><style>.locale,.copy{display:none} article[hidden]{display:block}article{margin-top:36px}</style></noscript>
+</head><body>
+<header><div class="logo"><svg aria-hidden="true" viewBox="42 62 172 132" fill="currentColor"><path d="M44 76H60L70 65H96V85.367A22 22 0 0 0 96 128.633V159.8L44 191Z M104 85.367A22 22 0 0 1 104 128.633Z M104 155L212 90.2V191H104Z"/></svg>Peppy</div>
+<label class="locale"><svg aria-hidden="true" class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span class="current" aria-hidden="true">한국어</span><svg aria-hidden="true" class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6.5 9.4 5.5 5.4 5.5-5.4"/></svg>
+<select aria-label="언어"><option value="ko" lang="ko">한국어</option><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option><option value="zh-Hant" lang="zh-Hant">繁體中文</option></select></label></header>
+<noscript><a href="#ko" lang="ko">한국어</a><a href="#en" lang="en">English</a><a href="#ja" lang="ja">日本語</a><a href="#zh-Hant" lang="zh-Hant">繁體中文</a></noscript>
+<main><article class="privacy" lang="ko" id="ko" data-language="언어">
+<h1>개인정보 처리방침</h1>
+<p class="date">시행일 2026년 12월 19일</p>
+<section><h2>Peppy에서 사진을 처리하는 방식</h2>
+<p>Peppy는 가입 없이 쓸 수 있어요. 개발자는 사진이나 얼굴 분석 결과를 외부 서버로 보내지 않아요. 광고를 표시하거나 다른 앱과 웹사이트에서 사용자를 추적하지 않아요.</p>
+<p>기기에서 촬영하거나 가져온 사진을 분석해 관절 위치, 윤곽, 시선, 소품과 배경의 선을 찾아 촬영 가이드를 만들어요. 피부 보정과 메이크업에는 얼굴 윤곽과 눈, 눈썹, 코, 입술의 위치, 피부 영역을 이용해요. 이 작업은 모두 기기 안에서 처리하며 인물을 식별하지 않아요.</p>
+</section>
+<section><h2>사진과 편집 기록 관리</h2>
+<p>앱은 설정을 기기에 저장해요. 같은 편집을 다시 보여주기 위해 사진, 가이드선, 얼굴 특징의 위치와 편집 기록을 기기에 보관할 수 있어요. 사진을 지우면 그 사진의 편집 정보도 함께 삭제돼요. 앱을 삭제하면 기기에 있는 앱 데이터가 지워져요.</p>
+<p>직접 저장하거나 자동 저장한 앨범 사본은 앱에서 사진을 지워도 남아요. 사본은 휴대폰 사진 앱에서 따로 삭제하세요. 기기의 백업 설정에 따라 앱 데이터가 백업에 포함될 수 있어요.</p>
+</section>
+<section><h2>접근 권한</h2>
+<p>카메라를 열 때 촬영 권한을 요청해요. 사진을 가져오면 시스템 사진 선택기에서 고른 사진만 받아요. 권한을 거절해도 다른 기능을 쓸 수 있어요. 권한을 바꾸려면 기기 설정에서 Peppy를 선택하세요.</p>
+<p>iPhone에서 앨범에 저장할 때는 사진을 추가할 권한만 요청해요.</p>
+<p>Android 10 이하에서는 앨범에 저장할 때 저장공간 권한을 요청할 수 있어요.</p>
+</section>
+<section><h2>Android 진단 정보</h2>
+<p>Android에서는 Google ML Kit가 기능 진단과 통계를 위해 제조사, 모델, 운영체제, 앱 이름과 버전, 설치별 식별자, 성능 지표, 기능 설정, 오류 코드를 HTTPS로 Google에 전송할 수 있어요. 사진과 분석 결과는 포함하지 않아요.</p>
+<div class="resources"><a class="other" href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit<svg aria-hidden="true" class="external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a class="other" href="https://policies.google.com/privacy">Google Privacy<svg aria-hidden="true" class="external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></section>
+<section><h2>의견을 보낼 때</h2>
+<p>설정에서 직접 전송을 누르면 FormSubmit이 선택한 주제와 작성한 글을 개발자 이메일로 전달해요. 앱은 이름, 이메일 주소, 사진이나 기기 식별자를 첨부하지 않아요. 글에 개인정보를 적지 마세요. 전송 서비스는 요청을 처리하는 과정에서 IP 주소 등 접속 정보를 받을 수 있어요.</p>
+<p>FormSubmit은 제출 내용을 30일간 보관한다고 안내해요. 개발자의 메일함은 별도예요. 직접 이메일로 문의하면 발신 주소와 본문도 받아요. 개발자는 문의 대응과 기능 개선에 필요한 동안만 메일을 보관하고, 목적을 달성하면 삭제해요.</p>
+<p>사진 출처를 누르면 Instagram이 열려요. 외부 서비스 이용에는 해당 서비스의 개인정보 처리방침이 적용돼요.</p>
+<div class="resources"><a class="other" href="https://formsubmit.co/documentation">FormSubmit<svg aria-hidden="true" class="external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></section>
+<section><h2>웹사이트 방문 기록</h2>
+<p>이 웹사이트를 제공하는 GitHub Pages는 보안을 위해 방문자의 IP 주소를 기록하고 보관해요.</p>
+<div class="resources"><a class="other" href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages<svg aria-hidden="true" class="external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></section>
+<section><h2>개인정보 문의 및 권리 행사</h2>
+<p>열람, 정정, 삭제, 처리 중지 또는 동의 철회를 원하면 아래 주소로 Peppy 개발자에게 연락해 주세요. 이름 없이 보낸 의견은 보낸 날짜와 주제를 알려주시면 찾는 데 도움이 돼요. 개발자는 기기 안의 사진에 접근할 수 없어요.</p>
+<p>만 14세 미만 아동을 대상으로 정보를 수집하지 않아요. 방침이 바뀌면 이 페이지와 앱에 변경 사항과 시행일을 표시해요.</p>
+<div class="resources"><a class="other" href="mailto:mlnsnwe@gmail.com">mlnsnwe@gmail.com<svg aria-hidden="true" class="mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="3.4"/><path d="m3.5 6.3 7 6a2.3 2.3 0 0 0 3 0l7-6"/></svg></a></div></section>
+<footer><a class="footer-link" href="support.html#ko"><svg aria-hidden="true" class="mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="3.4"/><path d="m3.5 6.3 7 6a2.3 2.3 0 0 0 3 0l7-6"/></svg>고객 지원<svg aria-hidden="true" class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6.5 9.4 5.5 5.4 5.5-5.4"/></svg></a></footer></article>
+<article class="privacy" lang="en" id="en" data-language="Language" hidden>
+<h1>Privacy Policy</h1>
+<p class="date">Effective December 19, 2026</p>
+<section><h2>How Peppy processes photos</h2>
+<p>Peppy works without an account. The developer does not send your photos or facial analysis results to a server, show ads or track you across apps or websites.</p>
+<p>On your device, Peppy finds joints, outlines, gaze, props and background lines in photos you take or import to make guides. Retouching and makeup use face contours, eyes, brows, nose, lips and skin regions. This analysis stays on the device and is not used to identify anyone.</p>
+</section>
+<section><h2>Photos and edit history</h2>
+<p>Settings are stored locally. Peppy may keep photos, guides, facial landmark positions and edit history on the device to reproduce edits. Deleting a photo removes its edit data. Deleting the app removes its local data.</p>
+<p>Manual and automatic exports remain in your photo library. Delete those copies separately in your photos app. Device backups may include app data depending on your settings.</p>
+</section>
+<section><h2>Permissions</h2>
+<p>Peppy requests camera access when you open the camera. Only the photos you choose in the system picker are imported. Other features still work if you decline. To change permissions, find Peppy in device settings.</p>
+<p>On iPhone, saving to Photos only requires permission to add photos.</p>
+<p>Saving on Android 10 or earlier may require storage access.</p>
+</section>
+<section><h2>Android diagnostics</h2>
+<p>On Android, Google ML Kit may send the manufacturer, model, OS, app package and version, per-install identifier, performance, configuration and error codes to Google over HTTPS for diagnostics and usage metrics. This excludes photos and analysis results.</p>
+<div class="resources"><a class="other" href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit<svg aria-hidden="true" class="external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a class="other" href="https://policies.google.com/privacy">Google Privacy<svg aria-hidden="true" class="external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></section>
+<section><h2>Sending feedback</h2>
+<p>Only when you press Send in Settings does FormSubmit forward your chosen topic and message to the developer by email. Peppy does not attach your name, email, photos or device ID. Leave personal details out of your message. The service may receive connection information such as your IP address.</p>
+<p>FormSubmit states that submissions are archived for 30 days. The developer’s inbox is separate. Direct email also includes your sender address and message. The developer keeps mail only as long as needed to handle your request and improve the app, then deletes it.</p>
+<p>Photo credits open Instagram. External services have their own privacy policies.</p>
+<div class="resources"><a class="other" href="https://formsubmit.co/documentation">FormSubmit<svg aria-hidden="true" class="external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></section>
+<section><h2>Website visits</h2>
+<p>GitHub Pages hosts this website and logs and stores visitor IP addresses for security.</p>
+<div class="resources"><a class="other" href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages<svg aria-hidden="true" class="external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></section>
+<section><h2>Privacy requests and contact</h2>
+<p>Contact the Peppy developer below for access, correction, deletion, restriction or withdrawal of consent. For feedback sent without a name, include the date and topic to help locate it. The developer cannot access your on-device photos.</p>
+<p>Peppy does not target children under 14 for data collection. Changes and their effective date will appear on this page and in the app.</p>
+<div class="resources"><a class="other" href="mailto:mlnsnwe@gmail.com">mlnsnwe@gmail.com<svg aria-hidden="true" class="mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="3.4"/><path d="m3.5 6.3 7 6a2.3 2.3 0 0 0 3 0l7-6"/></svg></a></div></section>
+<footer><a class="footer-link" href="support.html#en"><svg aria-hidden="true" class="mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="3.4"/><path d="m3.5 6.3 7 6a2.3 2.3 0 0 0 3 0l7-6"/></svg>Support<svg aria-hidden="true" class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6.5 9.4 5.5 5.4 5.5-5.4"/></svg></a></footer></article>
+<article class="privacy" lang="ja" id="ja" data-language="言語" hidden>
+<h1>プライバシーポリシー</h1>
+<p class="date">2026年12月19日施行</p>
+<section><h2>Peppyでの写真の処理</h2>
+<p>Peppyは登録なしで使えます。開発者は写真や顔の解析結果を外部サーバーに送信しません。広告を表示したり、他のアプリやサイトを横断して利用者を追跡したりすることもありません。</p>
+<p>撮影または読み込んだ写真から、関節、輪郭、視線、小物、背景の線を検出し、撮影ガイドを作ります。肌の補正やメイクには顔の輪郭、目、眉、鼻、唇の位置と肌の範囲を使います。解析はすべて端末内で行い、個人の特定には使いません。</p>
+</section>
+<section><h2>写真と編集履歴の管理</h2>
+<p>設定は端末内に保存されます。編集を再現するため、写真、ガイド線、顔の各部の位置、編集履歴を端末内に保存する場合があります。写真を削除するとその編集情報も消えます。アプリを削除すると端末上のアプリデータが消えます。</p>
+<p>手動または自動でアルバムに保存した写真は残ります。端末の写真アプリで別途削除してください。端末の設定によってはアプリのデータがバックアップに含まれます。</p>
+</section>
+<section><h2>アクセス権限</h2>
+<p>カメラを開くと撮影の許可を求めます。読み込むのは端末の写真選択画面で選んだ写真だけです。許可しなくても他の機能は使えます。変更するには端末の設定でPeppyを選んでください。</p>
+<p>iPhoneでの保存には写真の追加のみを許可してもらいます。</p>
+<p>Android 10以前では保存時にストレージ権限を求める場合があります。</p>
+</section>
+<section><h2>Androidの診断情報</h2>
+<p>Androidでは診断と利用統計のために、Google ML Kitがメーカー、機種、OS、アプリのパッケージ名とバージョン、インストールごとの識別子、性能指標、設定、エラーコードをHTTPSでGoogleに送ることがあります。写真と解析結果は含まれません。</p>
+<div class="resources"><a class="other" href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit<svg aria-hidden="true" class="external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a class="other" href="https://policies.google.com/privacy">Google Privacy<svg aria-hidden="true" class="external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></section>
+<section><h2>フィードバックの送信</h2>
+<p>設定画面で送信を押したときだけ、FormSubmitが選んだ項目と本文を開発者にメールで転送します。アプリは氏名、メールアドレス、写真、端末識別子を添付しません。本文に個人情報を書かないでください。サービスにはIPアドレスなどの接続情報が伝わる場合があります。</p>
+<p>FormSubmitによると送信内容は30日間保存されます。開発者の受信箱は別です。直接メールを送ると送信元アドレスと本文も届きます。開発者は問い合わせ対応や改善に必要な間だけメールを保管し、目的を達成したら削除します。</p>
+<p>写真の出典をタップするとInstagramが開きます。外部サービスには各社のプライバシーポリシーが適用されます。</p>
+<div class="resources"><a class="other" href="https://formsubmit.co/documentation">FormSubmit<svg aria-hidden="true" class="external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></section>
+<section><h2>ウェブサイトへのアクセス</h2>
+<p>このウェブサイトを提供するGitHub Pagesは、セキュリティのために訪問者のIPアドレスを記録、保存します。</p>
+<div class="resources"><a class="other" href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages<svg aria-hidden="true" class="external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></section>
+<section><h2>お問い合わせと権利の行使</h2>
+<p>開示、訂正、削除、利用停止、同意の撤回については下記のPeppy開発者までご連絡ください。匿名のご意見は送信日と項目をお知らせいただくと探しやすくなります。開発者は端末内の写真にアクセスできません。</p>
+<p>14歳未満の子どもを対象とした情報収集は行いません。変更内容と施行日はこのページとアプリに掲載します。</p>
+<div class="resources"><a class="other" href="mailto:mlnsnwe@gmail.com">mlnsnwe@gmail.com<svg aria-hidden="true" class="mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="3.4"/><path d="m3.5 6.3 7 6a2.3 2.3 0 0 0 3 0l7-6"/></svg></a></div></section>
+<footer><a class="footer-link" href="support.html#ja"><svg aria-hidden="true" class="mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="3.4"/><path d="m3.5 6.3 7 6a2.3 2.3 0 0 0 3 0l7-6"/></svg>サポート<svg aria-hidden="true" class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6.5 9.4 5.5 5.4 5.5-5.4"/></svg></a></footer></article>
+<article class="privacy" lang="zh-Hant" id="zh-Hant" data-language="語言" hidden>
+<h1>隱私權政策</h1>
+<p class="date">2026 年 12 月 19 日生效</p>
+<section><h2>Peppy 如何處理照片</h2>
+<p>Peppy 無須註冊即可使用。開發者不會將照片或臉部分析結果傳至外部伺服器，也不會顯示廣告或跨 App 和網站追蹤使用者。</p>
+<p>Peppy 會從拍攝或匯入的照片中找出關節位置、輪廓、視線、物件和背景線條，製作拍攝引導線。修膚和上妝會使用臉部輪廓、眼睛、眉毛、鼻子、嘴唇的位置及肌膚區域。分析均在裝置上完成，不用於辨識身分。</p>
+</section>
+<section><h2>照片與編輯記錄</h2>
+<p>設定儲存在裝置上。為了重現編輯結果，Peppy 可能在裝置上保留照片、引導線、臉部特徵位置與編輯記錄。刪除照片時會一併刪除編輯資料。刪除 App 會移除本機的 App 資料。</p>
+<p>手動或自動儲存到相簿的副本仍會保留，請在裝置的照片 App 中另外刪除。裝置備份可能依設定包含 App 資料。</p>
+</section>
+<section><h2>存取權限</h2>
+<p>開啟相機時會要求相機權限。匯入時只會取得你在系統選取器中選擇的照片。拒絕不會影響其他功能。如需變更權限，請在裝置設定中選取 Peppy。</p>
+<p>在 iPhone 上儲存照片時，只會要求新增照片的權限。</p>
+<p>Android 10 或更早版本儲存時可能需要儲存空間權限。</p>
+</section>
+<section><h2>Android 診斷資料</h2>
+<p>在 Android 上，Google ML Kit 可能透過 HTTPS 將製造商、機型、作業系統、套件名稱與版本、每次安裝的識別碼、效能指標、設定及錯誤代碼傳給 Google，用於診斷和使用統計。不包含照片和分析結果。</p>
+<div class="resources"><a class="other" href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit<svg aria-hidden="true" class="external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a class="other" href="https://policies.google.com/privacy">Google Privacy<svg aria-hidden="true" class="external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></section>
+<section><h2>傳送意見時</h2>
+<p>只有在設定中按下傳送，FormSubmit 才會將所選主題和內容以電子郵件轉寄給開發者。App 不附上姓名、電子郵件地址、照片或裝置識別碼。請勿在內容中填寫個資。服務可能收到 IP 位址等連線資訊。</p>
+<p>FormSubmit 表示會將提交的內容保存 30 天。開發者的信箱另行管理。直接來信也會提供寄件地址和內文。開發者只在處理問題及改善功能所需期間保留郵件，完成後即刪除。</p>
+<p>點選照片來源會開啟 Instagram。外部服務適用各自的隱私權政策。</p>
+<div class="resources"><a class="other" href="https://formsubmit.co/documentation">FormSubmit<svg aria-hidden="true" class="external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></section>
+<section><h2>網站造訪記錄</h2>
+<p>本網站由 GitHub Pages 託管。為了維護安全，GitHub Pages 會記錄並保存訪客的 IP 位址。</p>
+<div class="resources"><a class="other" href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages<svg aria-hidden="true" class="external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></section>
+<section><h2>隱私權聯絡方式與權利行使</h2>
+<p>如需查閱、更正、刪除、限制處理或撤回同意，請透過下方信箱聯絡 Peppy 開發者。若以匿名方式提交意見，請提供日期和主題以便查找。開發者無法存取裝置上的照片。</p>
+<p>Peppy 不會以未滿 14 歲的兒童為對象收集資料。政策變更及生效日期將公布於本頁和 App 內。</p>
+<div class="resources"><a class="other" href="mailto:mlnsnwe@gmail.com">mlnsnwe@gmail.com<svg aria-hidden="true" class="mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="3.4"/><path d="m3.5 6.3 7 6a2.3 2.3 0 0 0 3 0l7-6"/></svg></a></div></section>
+<footer><a class="footer-link" href="support.html#zh-Hant"><svg aria-hidden="true" class="mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="3.4"/><path d="m3.5 6.3 7 6a2.3 2.3 0 0 0 3 0l7-6"/></svg>使用說明與支援<svg aria-hidden="true" class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6.5 9.4 5.5 5.4 5.5-5.4"/></svg></a></footer></article></main>
+<script>(function () {
+  const articles = [...document.querySelectorAll('article')];
+  const select = document.querySelector('select');
+  const supported = articles.map(article => article.id);
+  const system = (navigator.languages || [navigator.language]).map(tag =>
+    /^zh-(Hant|TW|HK|MO)(-|$)/i.test(tag) ? 'zh-Hant' : tag.split('-')[0]
+  ).find(code => supported.includes(code)) || 'en';
+
+  function display() {
+    const hash = location.hash.slice(1);
+    const language = supported.includes(hash) ? hash : system;
+    const active = document.getElementById(language);
+    document.documentElement.lang = language;
+    articles.forEach(article => { article.hidden = article !== active; });
+    document.title = 'Peppy · ' + active.querySelector('h1').textContent;
+    select.value = language;
+    select.setAttribute('aria-label', active.dataset.language);
+    document.querySelector('.current').textContent = select.selectedOptions[0].text;
+  }
+
+  display();
+  select.addEventListener('change', () => {
+    history.replaceState(null, '', '#' + select.value);
+    display();
+    window.scrollTo(0, 0);
+  });
+  window.addEventListener('hashchange', display);
+  window.addEventListener('pageshow', event => {
+    if (!event.persisted && supported.includes(location.hash.slice(1))) window.scrollTo(0, 0);
+  });
+  document.querySelectorAll('.copy').forEach(button => {
+    let timer;
+    const card = button.closest('.contact');
+    const address = card.querySelector('.mail span');
+    const status = card.querySelector('[role=status]');
+    button.addEventListener('click', async () => {
+      clearTimeout(timer);
+      try {
+        await navigator.clipboard.writeText(address.textContent);
+        button.dataset.copied = 'true';
+        status.textContent = button.dataset.success;
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(address);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        status.textContent = button.dataset.manual;
+      }
+      timer = setTimeout(() => {
+        delete button.dataset.copied;
+        status.textContent = '';
+      }, 2600);
+    });
+  });
+}());</script></body></html>
